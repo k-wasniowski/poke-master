@@ -4,14 +4,16 @@ Prosta gra 2D w Pygame, rozwijana krok po kroku.
 
 ## Wymagania
 
-- Python 3.12 lub nowszy
+- Python 3.12 (inne wersje, np. 3.15, nie są wspierane)
+
+Wersja jest zapisana w pliku `.python-version`. Czytają go m.in. `uv` i `pyenv`.
 
 ## Instalacja
 
 W folderze projektu:
 
 ```powershell
-python -m venv .venv
+py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
